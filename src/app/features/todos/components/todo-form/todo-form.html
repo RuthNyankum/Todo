@@ -1,0 +1,13 @@
+<div class="todo-form">
+  <!-- Two-way bound input for the todo title -->
+  <input
+    type="text"
+    [(ngModel)]="todoTitle"
+    (keyup.enter)="addTodo()"
+    placeholder="Enter a new todo..."
+    class="todo-input"
+  />
+
+  <!-- Add button disabled when the input is invalid -->
+  <button (click)="addTodo()" [disabled]="!isValidTitle()" class="add-button">Add Todo</button>
+</div>

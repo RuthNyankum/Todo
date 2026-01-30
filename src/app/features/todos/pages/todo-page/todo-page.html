@@ -1,0 +1,46 @@
+<div class="todos-page">
+  <!-- Page header -->
+  <header class="header">
+    <h1 class="title">Todo App</h1>
+
+    <!-- Todo statistics and filter controls -->
+    <div class="stats">
+      <!-- Show total number of todos and switch to "all" filter -->
+      <span class="stat" (click)="setFilter('all')">
+        <span class="stat-label">Total:</span>
+        <span class="stat-value">
+          {{ todoService.totalTodos() }}
+        </span>
+      </span>
+
+      <!-- Show active todos and apply "active" filter -->
+      <span class="stat" (click)="setFilter('active')">
+        <span class="stat-label">Active:</span>
+        <span class="stat-value active">
+          {{ todoService.activeTodos() }}
+        </span>
+      </span>
+
+      <!-- Show completed todos and apply "completed" filter -->
+      <span class="stat" (click)="setFilter('completed')">
+        <span class="stat-label">Completed:</span>
+        <span class="stat-value completed">
+          {{ todoService.completedTodos() }}
+        </span>
+      </span>
+    </div>
+  </header>
+
+  <!-- Main content area -->
+  <main class="main-content">
+    <!-- Form component for adding new todos -->
+    <app-todo-form />
+
+    <!-- List component displaying filtered todos -->
+    <app-todo-list
+      [todos]="todoService.filteredTodos()"
+      (toggle)="handleToggle($event)"
+      (delete)="handleDelete($event)"
+    />
+  </main>
+</div>

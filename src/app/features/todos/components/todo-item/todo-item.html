@@ -1,0 +1,20 @@
+<div class="todo-item" [class.completed]="todo.completed">
+  <div class="todo-content">
+    <!-- Checkbox reflects and toggles completed state -->
+    <input
+      type="checkbox"
+      class="todo-checkbox"
+      [checked]="todo.completed"
+      (change)="onToggle()"
+      [id]="'todo-' + todo.id"
+    />
+
+    <!-- Clicking the label toggles the checkbox -->
+    <label class="todo-title" [for]="'todo-' + todo.id">
+      {{ todo.title }}
+    </label>
+  </div>
+
+  <!-- Deletes the todo -->
+  <button class="delete-button" (click)="onDelete()" aria-label="Delete todo">✕</button>
+</div>

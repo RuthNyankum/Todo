@@ -1,0 +1,15 @@
+<div class="todo-list">
+  <!-- Show empty state when there are no todos -->
+  @if (todos.length === 0) {
+    <div class="empty-state">
+      <p class="empty-message">No todos yet. Add one to get started!</p>
+    </div>
+  } @else {
+    <!-- Render each todo item -->
+    <div class="todos-container">
+      @for (todo of todos; track todo.id) {
+        <app-todo-item [todo]="todo" (toggle)="onToggle($event)" (delete)="onDelete($event)" />
+      }
+    </div>
+  }
+</div>
