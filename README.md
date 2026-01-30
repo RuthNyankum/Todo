@@ -1,59 +1,88 @@
-# MyTodo
+Angular Todo App
+A modern, Todo application built with Angular 21, showcasing best practices in component architecture, state management with Signals, and TypeScript.
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.1.0.
+Features
+Core Functionality
+    • Create Todos - Add new tasks with input validation 
+    • View Todos - Display all todos with their completion status 
+    • Toggle Completion - Mark todos as complete/incomplete 
+    • Delete Todos - Remove tasks from the list 
+    • Filter Todos - View All, Active, or Completed todos 
+    • Real-time Statistics - Track total, active, and completed todos 
+    
+Technical Highlights
+    • Built with Angular 21 and standalone components 
+    • State management using Angular Signals 
+    • Clean architecture with separation of concerns 
+    • Type-safe with TypeScript interfaces 
+    
+Prerequisites
+Before you begin, ensure you have the following installed:
+    • Node.js (v18.19.0 or higher)
+    • npm (comes with Node.js) 
+    • Angular CLI (v21.x) 
+To verify your installations:
+node --version
+npm --version
+ng version
 
-## Development server
+Installation
+1. Clone the Repository
+git clone https://github.com/RuthNyankum/Todo.git
+cd Todo
 
-To start a local development server, run:
+3. Install Dependencies
+npm install
 
-```bash
+This will install all required packages, including:
+    • Angular framework 
+    • TypeScript 
+    • Development dependencies 
+    
+5. Run the Application
 ng serve
-```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+The application will start on http://localhost:4200/
+Open your browser and navigate to:
+http://localhost:4200
 
-## Code scaffolding
+Architecture Patterns
+    • Core Layer: Shared services, interfaces, and utilities 
+    • Features Layer: Domain-specific components organized by feature 
+    
+How to Use
+Adding a Todo
+    1. Type your task in the input field 
+    2. Press Enter or click the Add Todo button 
+    3. The todo appears in the list 
+    
+Completing a Todo
+    • Click the checkbox next to a todo to toggle its completion status 
+    • Completed todos will have a strikethrough style
+    
+Deleting a Todo
+    • Click the ✕ button to remove a todo 
+    
+Filtering Todos
+Click on the statistics at the top:
+    • Total - Show all todos 
+    • Active - Show only incomplete todos 
+    • Completed - Show only completed todos 
+    
+Validation Rules
+The app includes built-in validation:
+    • Empty todos cannot be added 
+    • Whitespace-only todos are rejected 
+    • Input is automatically trimmed 
+    • Add button is disabled for invalid input 
+    
+Technologies Used
+Anguar 21
+Typescript
+HTML 5 & CSS3
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+Author
+Ruth Nyankum
+    • GitHub: @RuthNyankum 
+    • LinkedIn: http://www.linkedin.com/in/ruthnyankum 
 
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
